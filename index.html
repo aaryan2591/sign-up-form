@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-up form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="img-container">
+    <img class="hero-img" src="./red-zeppelin-auQNnlJmzx0-unsplash.jpg" alt="Coastline with trees along a beach">
+   <div class="logo">
+    <img class="logo-img" src="./odin-lined.png" alt="odin logo">
+    <p class="logo-text">ODIN</p>
+   </div>
+   <figure>
+   <figcaption>
+    Photo by <a href="https://unsplash.com/@redzeppelin?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Red Zeppelin</a> on <a href="https://unsplash.com/photos/sup-boarder-along-bantham-beach-devon-coastline-auQNnlJmzx0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
+   </figcaption> 
+   </figure>
+    </div>
+    <div class="content">
+        <div class="header">
+            <p>
+            This is not a real online service! You know you need something like this in your life to help you realize your biggest dreams. Sign up <i>now</i> to get started.
+            </p>
+            <p>
+                You <i>know</i> you want to.
+            </p>
+        </div>
+        <div class="form-container">
+            <h2>Let's do this!</h2>
+            <form method="post" action="" id="signup-form">
+                <p>
+                <label for="firstname">FIRST NAME *</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Thor" pattern="[A-Za-z]+" autocomplete="given-name" required>
+                </p>
+                <p>
+                    <label for="lastname">LAST NAME *</label>
+                    <input type="text" id="lastname" name="lastname" placeholder="Odinson" pattern="[A-Za-z]+" autocomplete="family-name" required>
+                </p>
+                <p>
+                     <label for="email">EMAIL:</label>
+                    <input type="email" id="email" name="email" autocomplete="email">
+                </p>
+                <p>
+                     <label for="number">PHONE NUMBER:</label>
+                    <input type="tel" id="number" pattern="[0-9]{10}" title="Enter a 10 digit number" name="number" autocomplete="tel">
+                </p>
+                <p>
+                    <label for="password">PASSWORD *</label>
+                    <input type="password" id="password" name="password" placeholder=" " autocomplete="new-password" pattern="(?=.*\d)(?=.*[a-z])(?=.*\W).{8,}" title="Password must contain atleast 8 characters including 1 number 1 lowercase letter and 1 special character" required>
+                </p>
+                <p>
+                    <label for="confirmpass">CONFIRM PASSWORD *</label>
+                    <input type="password" id="confirmpass" name="confirmpass" placeholder=" " autocomplete="new-password" pattern="(?=.*\d)(?=.*[a-z])(?=.*\W).{8,}" title="Password must contain atleast 8 characters including 1 number 1 lowercase letter and 1 special character" required>
+                </p>
+            </form>
+        </div>
+        <div class="submit">
+            <button type="submit" form="signup-form">Create account</button>
+            <p>Already have an account? <a href="#">Log in</a></p>
+        </div>
+    </div>
+</body>
+</html>
